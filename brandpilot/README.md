@@ -28,6 +28,23 @@ Gemini CLI, Cursor, Qwen Code, `npx skills` and other MCP clients: see the
 It contains Markdown instructions and JSON configuration only: no local executables, hooks, install scripts or
 package launchers, and no credentials.
 
+## What the server's tools can change
+
+Most tools only read. These tools of the hosted Social server act on your accounts, and Claude calls them only after
+you approve that exact action:
+
+- **Publish:** `approve_plan` and `approve_posts` approve posts that then publish on their scheduled times to your
+  connected X, LinkedIn, TikTok, YouTube Shorts, Instagram and Hashnode accounts. `set_publishing_mode` can switch the
+  workspace to automatic, where new plan posts publish without further review; it is used only after you confirm.
+- **Change or remove posts:** `add_post`, `edit_post`, `reschedule_post` and `cancel_post` add, edit, move and cancel
+  scheduled posts. `pause_workspace` pauses or resumes all publishing.
+- **Change access:** `connect_account` returns a one-time link where you grant Social access on the platform's own
+  page; `select_account` chooses which connected accounts the brand uses.
+- **Save workspace data:** `save_brief`, `create_plan`, `create_playbook`, `edit_playbook` and `import_video` save
+  your brief, plans, playbook and imported videos.
+- **Payments:** no tool charges you. `get_plan_options` only returns a link to the plan page, where you see the price,
+  accept the Terms and pay yourself.
+
 ## AI models used
 
 Social passes your brief to another AI model that writes the plans and post drafts: Google Gemini, operated by Google

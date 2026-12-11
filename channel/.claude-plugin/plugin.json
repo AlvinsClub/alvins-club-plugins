@@ -1,8 +1,8 @@
 {
   "name": "alvins-club-channel",
   "displayName": "Alvin's Club Channel",
-  "version": "1.1.1",
-  "description": "Decide what to post next on TikTok, Instagram, YouTube Shorts, X, LinkedIn and Pinterest from your own results: analyze what worked, draft platform-specific captions and publish with your approval. AI drafts, analysis and video reviews are written by Google Gemini and OpenAI GPT models, operated by Google and OpenAI and accessed through Alvin's Club's gateway. Start by saying: Connect my social accounts in Alvin's Club Channel.",
+  "version": "1.1.2",
+  "description": "Decide what to post next on TikTok, Instagram, YouTube Shorts, X, LinkedIn and Pinterest from your own results: analyze what worked, draft platform-specific captions and publish with your approval. AI drafts, analysis and video reviews are written by Google Gemini and OpenAI GPT models, operated by Google and OpenAI and accessed through Alvin's Club's gateway. Its tools can publish, edit, reschedule, cancel and delete posts on your connected accounts and connect or disconnect them, always after your approval. Start by saying: Connect my social accounts in Alvin's Club Channel.",
   "author": {
     "name": "FUTUREVERSE TECHNOLOGIES LLC",
     "email": "service@alvinsclub.ai",
