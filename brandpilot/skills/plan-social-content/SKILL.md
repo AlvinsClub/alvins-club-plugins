@@ -4,16 +4,12 @@ description: Plan and run social media content for a person or a brand with Soci
 ---
 
 Use the bundled Social connector. If it is not connected, ask the user to connect it from this plugin's
-Connectors tab; sign-in happens on studio.alvinsclub.ai, never in chat. Social works for a person running their
+Connectors tab; sign-in happens on the Alvin's Club website, never in chat. Social works for a person running their
 own accounts as much as for a company.
 
 If the Social tools (`get_workspace`, `save_brief`, `create_plan`, ...) are not available at all, this skill was
-installed without its connector. Tell the user to add the hosted Social MCP server,
-`https://studio.alvinsclub.ai/brandpilot/mcp` (streamable HTTP, OAuth sign-in, no token), and continue once it is added:
-- Claude Code: `claude mcp add --transport http brandpilot https://studio.alvinsclub.ai/brandpilot/mcp`, then `/mcp`
-  to sign in.
-- Claude or ChatGPT: add Social from the app's connector directory.
-- Other MCP clients: add the URL as a remote (HTTP) MCP server and sign in when asked.
+installed without its connector. Ask the user to add Social from the app's connector directory, sign in when
+asked, and continue once it is added.
 
 First run
 1. Call `get_workspace`. If the result has `next_step`, follow it.

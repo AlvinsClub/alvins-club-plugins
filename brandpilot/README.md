@@ -8,25 +8,13 @@ post from: in one step Social reads it, drafts your brand card (marking what cam
 guess) and shows example posts written for you. Not ready? Ask to see an example first. Then it helps you connect your accounts,
 approve posts and choose how they publish, all in the chat.
 
-## Install
-
-Claude Code:
-
-```bash
-/plugin install brandpilot --marketplace AlvinsClub/alvins-club-plugins
-```
-
-Gemini CLI, Cursor, Qwen Code, `npx skills` and other MCP clients: see the
-[repository README](https://github.com/AlvinsClub/alvins-club-plugins#install-brandpilot).
-
 ## What is in this plugin
 
-- `.mcp.json`: the remote Social connector, https://studio.alvinsclub.ai/brandpilot/mcp (OAuth sign-in on
-  studio.alvinsclub.ai; you can connect first and add your email later).
-- `skills/plan-social-content`: how Claude runs the first setup and everyday requests.
+- The hosted Social connector, which signs in through the Alvin's Club website; you can connect first
+  and add your email later.
+- The plan-social-content skill: how Claude runs the first setup and everyday requests.
 
-It contains Markdown instructions and JSON configuration only: no local executables, hooks, install scripts or
-package launchers, and no credentials.
+It contains Markdown instructions and JSON configuration only, with no programs to run and no credentials.
 
 ## What the server's tools can change
 
@@ -59,9 +47,6 @@ the publishing mode you choose and report requests.
 Connecting a social account happens on that platform's own consent page through a one-time link. Posts publish
 according to the publishing mode you choose (a new workspace reviews every post in the chat; you can switch to weekly approval or automatic publishing).
 
-- Documentation: https://studio.alvinsclub.ai/brandpilot/mcp-guide
-- Privacy policy: https://studio.alvinsclub.ai/privacy
-- Terms: https://studio.alvinsclub.ai/terms
-- Support: service@alvinsclub.ai
+Documentation, the privacy policy, the terms and a support contact are linked from this plugin's listing.
 
 Alvin's Club is a brand of EchoooMall E-commerce Pte. Ltd., operated by FUTUREVERSE TECHNOLOGIES LLC under license.
