@@ -20,6 +20,14 @@ Claude Code:
 It contains Markdown instructions and JSON configuration only: no local executables, hooks, install scripts or
 package launchers, and no credentials.
 
+## AI models used
+
+Channel passes your requests to other AI models that write the result: captions and titles from
+`draft_channel_copy`, the sampled-frame review from `review_channel_video`, and the interpretation added when you ask
+for `include_ai=true`. These are written by Google Gemini and OpenAI GPT models, operated by Google and OpenAI and
+accessed through Alvin's Club's own gateway, not by Claude. Treat their output as a draft to check. See the privacy
+policy for the current list of AI providers.
+
 ## Data it sends
 
 Tool calls send what the request needs to Channel's hosted service: the platforms you connect (through each

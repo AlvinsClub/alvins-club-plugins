@@ -1,8 +1,8 @@
 {
   "name": "brandpilot",
   "displayName": "Social by Alvin's Club",
-  "version": "1.4.1",
-  "description": "Plan and run social media content for yourself or your brand across X, LinkedIn, TikTok, YouTube Shorts, Instagram and Hashnode from one brief, right in Claude. Start by saying: Set up my brand in Social.",
+  "version": "1.4.2",
+  "description": "Plan and run social media content for yourself or your brand across X, LinkedIn, TikTok, YouTube Shorts, Instagram and Hashnode from one brief, right in Claude. Plans and drafts are written by Google Gemini, operated by Google and accessed through Alvin's Club's gateway. Start by saying: Set up my brand in Social.",
   "author": {
     "name": "FUTUREVERSE TECHNOLOGIES LLC",
     "email": "service@alvinsclub.ai",

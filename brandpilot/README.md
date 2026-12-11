@@ -28,6 +28,12 @@ Gemini CLI, Cursor, Qwen Code, `npx skills` and other MCP clients: see the
 It contains Markdown instructions and JSON configuration only: no local executables, hooks, install scripts or
 package launchers, and no credentials.
 
+## AI models used
+
+Social passes your brief to another AI model that writes the plans and post drafts: Google Gemini, operated by Google
+and accessed through Alvin's Club's own gateway, not Claude. Treat drafts as drafts to check before you approve them.
+See the privacy policy for the current list of AI providers.
+
 ## Data it sends
 
 Tool calls send what the request needs to Social's hosted service: the brief you approve (name, website or

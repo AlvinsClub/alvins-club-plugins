@@ -15,7 +15,7 @@
     {
       "name": "alvins-club-channel",
       "source": "./channel",
-      "description": "Decide what to post next from your own results: analyze what worked, draft platform-specific captions and publish with your approval.",
+      "description": "Decide what to post next from your own results: analyze what worked, draft platform-specific captions and publish with your approval. AI drafts and analysis are written by Google Gemini and OpenAI GPT models.",
       "category": "productivity"
     },
     {
