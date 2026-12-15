@@ -4,6 +4,11 @@ Check how your website shows up in Google Search and AI answers, right in Claude
 website's SEO and AI visibility." Article drafts are approved in the chat only when you approve them; nothing
 edits your website directly.
 
+Ask for the nine-page anonymous sample in Chinese, then give the address of a site you manage.
+The US$3 merchant report covers issues, evidence and impact. The US$99 full solution is a separate purchase.
+Sign in and pay on Alvin’s Club. Ask Claude for order status or a delivered report. Restricted results
+are available on the signed-in report page.
+
 ## Install
 
 Claude Code:
@@ -16,7 +21,7 @@ Claude Code:
 
 - `.mcp.json`: the remote SEO & GEO connector, https://studio.alvinsclub.ai/seo/mcp (OAuth sign-in on
   studio.alvinsclub.ai; you can connect first and add your email later).
-- `skills/get-started`: how Claude runs a site check, reads Search Console reports, keyword opportunities and
+- `skills/get-started`: how Claude provides order links, retrieves delivered reports, reads Search Console reports, keyword opportunities and
   page audits for websites you own or manage, shows article drafts for your approval and manages a connected
   Shopify store's product SEO fixes when you confirm.
 
@@ -25,7 +30,7 @@ package launchers, and no credentials.
 
 ## Data it sends
 
-Tool calls send what the request needs to the SEO & GEO hosted service: the website address you ask it to check,
+Tool calls send what the request needs to the SEO & GEO hosted service: the website address you provide, an order identifier for a requested report,
 and for websites you connect on the SEO workspace, report and page-audit requests. Search Console is connected on
 Google's own consent page; the chat gives you a one-time sign-in link to it. Checks cover sites the user owns or manages.
 
