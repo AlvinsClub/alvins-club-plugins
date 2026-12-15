@@ -1,8 +1,8 @@
 {
   "name": "alvins-club-seo",
   "displayName": "SEO & GEO by Alvin's Club",
-  "version": "1.3.0",
-  "description": "Check how your website shows up in Google Search and AI answers: an SEO audit with an AI visibility check, plus Search Console reports, keyword opportunities, page audits, article draft approval and Shopify product SEO fixes. Start by saying: Check my website's SEO and AI visibility.",
+  "version": "1.4.0",
+  "description": "Preview a sample, order an SEO and AI visibility report on the website, and read delivered findings in chat. Explore Search Console reports, keyword opportunities, page audits, article draft approval and Shopify product SEO fixes. Start by saying: Check my website's SEO and AI visibility.",
   "author": {
     "name": "FUTUREVERSE TECHNOLOGIES LLC",
     "email": "service@alvinsclub.ai",
