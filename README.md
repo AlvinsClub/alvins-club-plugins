@@ -7,6 +7,7 @@ README, license, icon, the remote MCP connector URL and skills. No service code 
   publishes posts for a person or a brand.
 - `channel/`: Alvin's Club Channel, analyze results, draft captions and publish with approval.
 - `seo/`: SEO & GEO by Alvin's Club, SEO audit and AI visibility for your website.
+- `deal/`: Deal By Alvin's Club, price comparison and deal finder for the US and Canada.
 
 ## Install Social
 
@@ -24,8 +25,8 @@ Add Social from the app's connector directory, or see https://social.alvinsclub.
 /plugin install brandpilot@alvins-club
 ```
 
-Then run `/mcp` and sign in to `brandpilot`. The same marketplace also lists `alvins-club-channel` and
-`alvins-club-seo`.
+Then run `/mcp` and sign in to `brandpilot`. The same marketplace also lists `alvins-club-channel`,
+`alvins-club-seo` and `alvins-club-deal`.
 
 Connector only, without the plugin:
 

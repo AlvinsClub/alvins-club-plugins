@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deal": {
+      "type": "http",
+      "url": "https://deal.alvinsclub.ai/mcp"
+    }
+  }
+}

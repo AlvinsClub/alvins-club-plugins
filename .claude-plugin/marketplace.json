@@ -1,6 +1,6 @@
 {
   "name": "alvins-club",
-  "description": "Alvin's Club plugins: Social (AI social media manager), Channel and SEO & GEO. Each plugin bundles a skill and a hosted MCP connector with OAuth sign-in.",
+  "description": "Alvin's Club plugins: Social (AI social media manager), Channel, SEO & GEO and Deal. Each plugin bundles a skill and a hosted MCP connector.",
   "owner": {
     "name": "FUTUREVERSE TECHNOLOGIES LLC",
     "email": "service@alvinsclub.ai"
@@ -22,6 +22,12 @@
       "name": "alvins-club-seo",
       "source": "./seo",
       "description": "SEO audit and AI visibility check for your own website, Search Console reports, keyword opportunities and article draft approval. Results include links to Alvin's Club's own paid report and plans.",
+      "category": "productivity"
+    },
+    {
+      "name": "alvins-club-deal",
+      "source": "./deal",
+      "description": "Price comparison and deal finder for the US and Canada: live prices, price drops and promo codes on Amazon, Walmart, Best Buy and other stores, plus price watches. Some buy links carry our affiliate tag.",
       "category": "productivity"
     }
   ]
