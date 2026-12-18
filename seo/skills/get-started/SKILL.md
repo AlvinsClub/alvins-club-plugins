@@ -32,7 +32,7 @@ Connected websites
 - `check_pages` reads the latest saved page audit for up to 10 of the website's own page URLs. Pages outside the
   saved sample are unchecked, not clean.
 - `list_article_drafts` shows the article drafts waiting for review on a connected website and its publishing
-  settings. Show the title and text before asking for approval.
+  options. Show the title and text before asking for approval.
 - `approve_article` approves one draft, only after the user approves that exact draft; pass its `draft_id` and
   `fingerprint`. The blog publishes it on its next run. A draft that changed is not approved: show it again.
 - `set_publishing` turns automatic work and publishing without review on or off, after the user confirms.

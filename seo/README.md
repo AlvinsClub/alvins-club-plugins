@@ -22,24 +22,15 @@ Results include promotion of Alvin's Club's own paid services, and say where:
 These links point only to Alvin's Club's own products. Results contain no third-party ads or affiliate links.
 Nothing is bought from the chat: you decide and pay on the Alvin's Club website.
 
-## Install
-
-Claude Code:
-
-```bash
-/plugin install alvins-club-seo --marketplace AlvinsClub/alvins-club-plugins
-```
-
 ## What is in this plugin
 
-- `.mcp.json`: the remote SEO & GEO connector, https://studio.alvinsclub.ai/seo/mcp (OAuth sign-in on
+- The remote SEO & GEO connector, https://studio.alvinsclub.ai/seo/mcp (OAuth sign-in on
   studio.alvinsclub.ai; you can connect first and add your email later).
 - `skills/get-started`: how Claude provides order links, retrieves delivered reports, reads Search Console reports, keyword opportunities and
   page audits for websites you own or manage, shows article drafts for your approval and manages a connected
   Shopify store's product SEO fixes when you confirm.
 
-It contains Markdown instructions and JSON configuration only: no local executables, hooks, install scripts or
-package launchers, and no credentials.
+It contains Markdown instructions and the connector address only. Nothing runs on your computer.
 
 ## Data it sends
 
