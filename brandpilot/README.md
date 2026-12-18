@@ -30,8 +30,7 @@ you approve that exact action:
   page; `select_account` chooses which connected accounts the brand uses.
 - **Save workspace data:** `save_brief`, `create_plan`, `create_playbook`, `edit_playbook` and `import_video` save
   your brief, plans, playbook and imported videos.
-- **Payments:** no tool charges you. `get_plan_options` only returns a link to the plan page, where you see the price,
-  accept the Terms and pay yourself.
+- **Payments:** no tool charges you or buys anything.
 
 ## AI models used
 
