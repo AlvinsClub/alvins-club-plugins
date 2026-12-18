@@ -5,7 +5,7 @@ website's SEO and AI visibility." Article drafts are approved in the chat only w
 edits your website directly.
 
 Ask for the nine-page anonymous sample in Chinese, then give the address of a site you manage.
-The US$3 merchant report covers issues, evidence and impact. The US$99 full solution is a separate purchase.
+The merchant report costs 3 Studio credits and covers issues, evidence and impact. The US$99 full solution is a separate purchase.
 Sign in and pay on Alvin’s Club. Ask Claude for order status or a delivered report. Restricted results
 are available on the signed-in report page.
 
@@ -13,9 +13,9 @@ are available on the signed-in report page.
 
 Results include promotion of Alvin's Club's own paid services, and say where:
 
-- Every delivered US$3 merchant report ends with a link to buy the separate US$99 full solution for the same
+- Every delivered merchant report ends with a link to buy the separate US$99 full solution for the same
   website (`upgrade_url`).
-- Checks of a website return a link to the US$3 report order page (`order_page_url`).
+- Checks of a website return a link to the merchant report order page (3 Studio credits) (`order_page_url`).
 - When you ask about SEO plans or upgrading, results include links to Alvin's Club paid plans with prices
   (`get_plan_options`).
 

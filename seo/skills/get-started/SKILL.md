@@ -10,13 +10,13 @@ Merchant reports and full solutions
 
 - For a sample, call `check_website` without a website. Share sample_url for the anonymous nine-page Chinese PDF.
 - For a website the user owns or manages, pass the supplied address to `check_website`. Share order_page_url for
-  the US$3 merchant report. No connected site or Search Console account is needed. The user registers or signs
-  in, accepts the terms and pays on the site. A link never starts a check or confirms payment.
+  the merchant report, which costs 3 Studio credits for one website. No connected site or Search Console account
+  is needed. The user registers or signs in on the site, where the credits are charged. A link never starts a check or confirms payment.
 - For existing orders, call `get_diagnosis_report` without an ID. Check the website, amount and status.
   Pass next_offset as offset for more orders. Share my_orders_url to resume checkout. If several orders match,
   ask which one. Only read a delivered report with its returned order_id. Use section summary, crawl, ai,
   competitors or plan as relevant. Share report_url for any restricted results.
-- A US$3 report shows issues, impact and evidence only. Never supply fixes, steps or workarounds for it.
+- A merchant report shows issues, impact and evidence only. Never supply fixes, steps or workarounds for it.
   End with upgrade_url for the same website’s separate US$99 full solution. The user decides and pays separately.
   Only use the matching delivered full report for solutions.
 - Use `get_website_check` only for historical check IDs. Respect fixes_note. Missing measurements are unknown.
