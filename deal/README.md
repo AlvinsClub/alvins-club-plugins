@@ -10,6 +10,12 @@ Compare prices and find deals in the US and Canada, right in Claude. Start by sa
 - Price watches: ask it to tell you when a product drops to a target price.
 - Products from independent Shopify brand stores.
 
+## Install in Claude Code
+
+```bash
+/plugin install alvins-club-deal --marketplace AlvinsClub/alvins-club-plugins
+```
+
 ## Affiliate links
 
 Some buy links in results carry our affiliate tag. As an Amazon Associate, deal earns from qualifying purchases.
