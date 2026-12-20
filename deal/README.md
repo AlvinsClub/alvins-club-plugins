@@ -1,6 +1,7 @@
 # Deal By Alvin's Club
 
-Compare prices and find deals in the US and Canada, right in Claude. Start by saying: "What can deal do for me?"
+Compare prices and find promo codes before you buy, in the US and Canada, right in Claude. Ask "where is this cheaper?",
+"is there a promo code for this Amazon link?" or start by saying: "What are today's best Amazon deals?"
 
 - Live prices for the same product on Amazon, Amazon.ca, Walmart and Best Buy Canada, in USD or CAD.
 - Promo codes and price drops, with reports from other shoppers on whether a code still works.
