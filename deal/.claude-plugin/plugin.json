@@ -1,8 +1,8 @@
 {
   "name": "alvins-club-deal",
   "displayName": "Deal By Alvin's Club",
-  "version": "1.0.2",
-  "description": "Price comparison and deal finder for the US and Canada. Ask where something is cheaper, whether there is a promo code, whether a price is good, or what is on sale today: live prices, price drops and promo codes on Amazon, Amazon.ca, Walmart, Best Buy, Best Buy Canada and other stores, price per unit for everyday essentials, and price-drop watches. It saves your shopping preferences and price watches when you ask. Some buy links carry our affiliate tag: as an Amazon Associate, deal earns from qualifying purchases. Start by saying: What can deal do for me?",
+  "version": "1.0.0",
+  "description": "Price comparison and deal finder for the US and Canada: live prices, price drops and promo codes on Amazon, Amazon.ca, Walmart, Best Buy, Best Buy Canada and other stores, price per unit for everyday essentials, and price-drop watches. It saves your shopping preferences and price watches when you ask. Some buy links carry our affiliate tag: as an Amazon Associate, deal earns from qualifying purchases. Start by saying: What can deal do for me?",
   "author": {
     "name": "Echooo E-Commerce Canada Ltd.",
     "email": "service@alvinsclub.ai",
@@ -25,8 +25,6 @@
     "walmart",
     "best buy",
     "canada",
-    "clearance",
-    "deals",
-    "shopping"
+    "clearance"
   ]
 }
