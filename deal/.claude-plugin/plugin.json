@@ -1,7 +1,7 @@
 {
   "name": "alvins-club-deal",
   "displayName": "Deal By Alvin's Club",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Compare prices and find promo codes before you buy, in the US and Canada. Ask where something is cheaper, whether an Amazon link has a promo code, whether a price is good, or what is on sale today. Live prices, price drops, coupon codes and clearance on Amazon, Amazon.ca, Walmart, Best Buy, Best Buy Canada and other stores, price per unit for everyday essentials, and price-drop watches. It saves your shopping preferences and price watches when you ask. Some buy links carry our affiliate tag: as an Amazon Associate, deal earns from qualifying purchases. Start by saying: What are today's best Amazon deals?",
   "author": {
     "name": "Echooo E-Commerce Canada Ltd.",
@@ -14,7 +14,7 @@
   "supportUrl": "https://deal.alvinsclub.ai/support?lang=en",
   "repository": "https://github.com/AlvinsClub/alvins-club-plugins",
   "license": "SEE LICENSE IN LICENSE",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./assets/icon.png",
   "keywords": [
     "deals",
     "amazon deals",
