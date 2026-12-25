@@ -3,10 +3,12 @@
 Plugin bundles for Claude, Claude Code, Cursor, Gemini CLI and other agents. Each folder holds one plugin: manifest,
 README, license, icon, the remote MCP connector URL and skills. No service code lives here.
 
-- `brandpilot/`: Social, an AI social media manager that runs inside ChatGPT and Claude: plans, drafts and
-  publishes posts for a person or a brand.
-- `channel/`: Alvin's Club Channel, analyze results, draft captions and publish with approval.
-- `seo/`: SEO & GEO by Alvin's Club, SEO audit and AI visibility for your website.
+- `brandpilot/`: [Social](https://www.alvinsclub.ai/agents/social), an AI social media manager that runs inside
+  ChatGPT and Claude: plans, drafts and publishes posts for a person or a brand.
+- `channel/`: [Alvin's Club Channel](https://www.alvinsclub.ai/agents/channel), analyze results, draft captions and
+  publish with approval.
+- `seo/`: [SEO & GEO by Alvin's Club](https://www.alvinsclub.ai/agents/seo-geo), SEO audit and AI visibility for your
+  website.
 - `deal/`: Deal By Alvin's Club, price comparison and deal finder for the US and Canada.
 
 ## Install Social
@@ -16,7 +18,7 @@ OAuth on studio.alvinsclub.ai the first time it is used: no API key, token or lo
 
 ### Claude and ChatGPT
 
-Add Social from the app's connector directory, or see https://social.alvinsclub.ai/.
+Add Social from the app's connector directory, or see https://www.alvinsclub.ai/agents/social.
 
 ### Claude Code plugin
 
@@ -75,5 +77,18 @@ Then reload the Cursor window and sign in to Social from Cursor's MCP settings.
 ### Any other MCP client
 
 Add `https://studio.alvinsclub.ai/brandpilot/mcp` as a remote (HTTP) MCP server and sign in when asked.
+
+## Learn more
+
+- [What an AI social media manager does, and how to choose one](https://www.alvinsclub.ai/agents/social/ai-social-media-manager)
+- [Social use cases](https://www.alvinsclub.ai/agents/social/use-cases) and
+  [pricing](https://www.alvinsclub.ai/agents/social/pricing)
+- Social compared with [Hootsuite](https://www.alvinsclub.ai/agents/social/compare/hootsuite-alternative),
+  [Buffer](https://www.alvinsclub.ai/agents/social/compare/buffer-alternative),
+  [Predis.ai](https://www.alvinsclub.ai/agents/social/compare/predis-alternative) and
+  [Metricool](https://www.alvinsclub.ai/agents/social/compare/metricool-alternative)
+- [All Alvin's Club connectors for ChatGPT and Claude](https://www.alvinsclub.ai/assistants), including
+  [Studio for Claude](https://www.alvinsclub.ai/studio-for-claude), which makes product videos
+  ([Studio compared with Creatify](https://www.alvinsclub.ai/compare/creatify-alternative))
 
 Alvin's Club is a brand of EchoooMall E-commerce Pte. Ltd., operated by FUTUREVERSE TECHNOLOGIES LLC under license.
